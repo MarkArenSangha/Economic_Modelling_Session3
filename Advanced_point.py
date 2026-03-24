@@ -1,4 +1,4 @@
-from Session_2_colour import ColorPoint
+from ../Session1/color_point import ColorPoint
 from session_1 import (Point)
 
 
