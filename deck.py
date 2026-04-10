@@ -57,3 +57,20 @@ if __name__ == "__main__":
     print(card) # printing the card
     print(deck) # printing the remaining deck
 
+
+    # card = PlayingCard("♦", "7")
+    # print(card.suit)
+    # print(card.rank)
+    # print(card)
+
+    # card.rank = "A"  # cheater, we dont like cheaters (this will now fail)
+    # print(card)
+
+    # print(deck._cards)
+
+    # deck.cards.append(card)  # this will fail because cards is a tuple
+    # print(deck)
+
+    card = deck.deal() #dealing one card
+    print(card) #printing the card
+    print(deck) #Printing the remaining deck
